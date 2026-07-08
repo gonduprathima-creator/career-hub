@@ -1,0 +1,6 @@
+{
+  "name": "CareerHub",
+  "description": "A premium personal career management dashboard and portfolio builder for students with AI-powered resume analysis, certificate vault, project hub, and preparation utilities.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
